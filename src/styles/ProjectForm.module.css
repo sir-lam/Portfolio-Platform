@@ -1,0 +1,55 @@
+.card {
+  background-color: #f5f5f5;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+.card label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 18px;
+}
+
+.card input,
+.card textarea {
+  display: block;
+  width: 100%;
+  margin-bottom: 18px;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #333;
+  border-radius: 6px;
+}
+
+.card button {
+  padding: 8px 40px;
+  font-size: 18px;
+  background-color: #fff;
+  border: 1px solid #333;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background-color: #e8e8e8;
+}
+
+.error {
+  color: #c00;
+  margin-top: 0;
+}
+
+@media (max-width: 600px) {
+  .card {
+    padding: 16px;
+  }
+
+  .card button {
+    width: 100%;
+  }
+}
